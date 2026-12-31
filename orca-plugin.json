@@ -1,0 +1,58 @@
+{
+  "manifestVersion": 2,
+  "id": "carbon-cobalt-theme",
+  "publisher": "maxouny",
+  "name": "Carbon Cobalt",
+  "version": "1.0.0",
+  "description": "Precision carbon-black dark and crisp paper-white light themes with cobalt blue accents, bundled Inter WOFF2 font, matching syntax highlighting, and terminal palettes.",
+  "license": "MIT",
+  "repository": "https://github.com/Maxouny/orca-carbon-cobalt-theme",
+  "engines": {
+    "orca": ">=1.4.253"
+  },
+  "execution": "data",
+  "capabilities": [],
+  "contributes": {
+    "fonts": [
+      {
+        "family": "Inter",
+        "faces": [
+          {
+            "path": "fonts/InterVariable.woff2",
+            "weight": "100 900",
+            "style": "normal"
+          },
+          {
+            "path": "fonts/InterVariable-Italic.woff2",
+            "weight": "100 900",
+            "style": "italic"
+          }
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "id": "carbon-cobalt-dark",
+        "title": "Carbon Cobalt Dark",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "carbon-cobalt-light",
+        "title": "Carbon Cobalt Light",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "carbon-cobalt-terminal-dark",
+        "title": "Carbon Cobalt Dark",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "carbon-cobalt-terminal-light",
+        "title": "Carbon Cobalt Light",
+        "path": "terminal/light.json"
+      }
+    ]
+  }
+}
