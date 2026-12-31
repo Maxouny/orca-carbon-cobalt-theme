@@ -1,6 +1,14 @@
 # Carbon Cobalt for Orca
 
-A high-precision dark and light theme suite for [Orca](https://www.onorca.dev), pairing a `#0a0a0a` carbon-black canvas and `#fcfcfc` paper-white light surface with cobalt blue accents (`#346bf1` / `#1b4ed8`), neutral active tabs, cohesive syntax colors, and matching terminal palettes.
+A high-precision dark and light theme suite for [Orca](https://www.onorca.dev), pairing a `#000000` carbon-black canvas and `#fcfcfc` paper-white light surface with cobalt blue accents (`#346bf1` / `#1b4ed8`), neutral active tabs, cohesive syntax colors, bundled Inter WOFF2 font, and matching terminal palettes.
+
+## Preview
+
+### Carbon Cobalt Dark
+![Carbon Cobalt Dark Preview](assets/preview-dark.svg)
+
+### Carbon Cobalt Light
+![Carbon Cobalt Light Preview](assets/preview-light.svg)
 
 ## Included
 

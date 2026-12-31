@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Carbon Cobalt Dark theme preview for Orca">
+  <defs>
+    <clipPath id="winClip">
+      <rect x="16" y="16" width="928" height="508" rx="12" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer canvas -->
+  <rect width="960" height="540" fill="#000000" rx="14" />
+
+  <!-- Window frame -->
+  <g clip-path="url(#winClip)">
+    <rect x="16" y="16" width="928" height="508" fill="#000000" />
+
+    <!-- Tab bar -->
+    <rect x="16" y="16" width="928" height="40" fill="#000000" />
+    <line x1="16" y1="56" x2="944" y2="56" stroke="#121212" stroke-width="1" />
+
+    <!-- Window dots -->
+    <circle cx="38" cy="36" r="5" fill="#181818" />
+    <circle cx="56" cy="36" r="5" fill="#181818" />
+    <circle cx="74" cy="36" r="5" fill="#181818" />
+
+    <!-- Active tab (neutral) -->
+    <rect x="102" y="16" width="166" height="40" fill="#070707" />
+    <rect x="102" y="54" width="166" height="2" fill="#346bf1" />
+    <text x="122" y="40" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="500">themes/dark.json</text>
+
+    <!-- Inactive tabs -->
+    <text x="288" y="40" fill="#a6a6a6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">themes/light.json</text>
+    <text x="430" y="40" fill="#a6a6a6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">orca-plugin.json</text>
+
+    <!-- Badge right -->
+    <rect x="796" y="24" width="132" height="24" rx="12" fill="#0d0d0d" stroke="#181818" />
+    <circle cx="812" cy="36" r="4" fill="#346bf1" />
+    <text x="824" y="40" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="500">Carbon Cobalt</text>
+
+    <!-- Sidebar -->
+    <rect x="16" y="56" width="210" height="468" fill="#000000" />
+    <line x1="226" y1="56" x2="226" y2="524" stroke="#121212" stroke-width="1" />
+
+    <text x="32" y="84" fill="#a6a6a6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">WORKSPACE</text>
+
+    <!-- Active sidebar item -->
+    <rect x="24" y="96" width="192" height="30" rx="6" fill="#0d0d0d" stroke="#181818" />
+    <text x="36" y="115" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">themes/dark.json</text>
+    <text x="196" y="115" fill="#34d399" font-family="Consolas, SF Mono, monospace" font-size="11" font-weight="700">A</text>
+
+    <text x="36" y="147" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">themes/light.json</text>
+    <text x="196" y="147" fill="#34d399" font-family="Consolas, SF Mono, monospace" font-size="11" font-weight="700">A</text>
+
+    <text x="36" y="177" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">terminal/dark.json</text>
+    <text x="195" y="177" fill="#60a5fa" font-family="Consolas, SF Mono, monospace" font-size="11" font-weight="700">M</text>
+
+    <text x="36" y="207" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">orca-plugin.json</text>
+    <text x="195" y="207" fill="#60a5fa" font-family="Consolas, SF Mono, monospace" font-size="11" font-weight="700">M</text>
+
+    <text x="36" y="237" fill="#a6a6a6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">legacy-theme.json</text>
+    <text x="196" y="237" fill="#ff6467" font-family="Consolas, SF Mono, monospace" font-size="11" font-weight="700">D</text>
+
+    <!-- Swatches in sidebar -->
+    <line x1="28" y1="268" x2="214" y2="268" stroke="#121212" stroke-width="1" />
+    <text x="32" y="292" fill="#a6a6a6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">PALETTE</text>
+
+    <rect x="32" y="306" width="24" height="24" rx="5" fill="#000000" stroke="#181818" />
+    <rect x="64" y="306" width="24" height="24" rx="5" fill="#070707" stroke="#181818" />
+    <rect x="96" y="306" width="24" height="24" rx="5" fill="#0d0d0d" stroke="#181818" />
+    <rect x="128" y="306" width="24" height="24" rx="5" fill="#346bf1" />
+    <rect x="160" y="306" width="24" height="24" rx="5" fill="#ffffff" />
+
+    <text x="32" y="352" fill="#a6a6a6" font-family="Consolas, SF Mono, monospace" font-size="11">bg: #000000</text>
+    <text x="32" y="370" fill="#a6a6a6" font-family="Consolas, SF Mono, monospace" font-size="11">card: #070707</text>
+    <text x="32" y="388" fill="#a6a6a6" font-family="Consolas, SF Mono, monospace" font-size="11">primary: #346bf1</text>
+    <text x="32" y="406" fill="#a6a6a6" font-family="Consolas, SF Mono, monospace" font-size="11">text: #ffffff</text>
+    <text x="32" y="424" fill="#a6a6a6" font-family="Consolas, SF Mono, monospace" font-size="11">muted: #a6a6a6</text>
+
+    <!-- Main editor card -->
+    <rect x="246" y="74" width="678" height="218" rx="10" fill="#070707" stroke="#121212" />
+    <text x="266" y="98" fill="#a6a6a6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">SYNTAX &amp; DIFF</text>
+
+    <!-- Diff highlights -->
+    <rect x="260" y="210" width="650" height="22" rx="4" fill="#fb414a" fill-opacity="0.14" />
+    <rect x="260" y="234" width="650" height="22" rx="4" fill="#10b981" fill-opacity="0.14" />
+
+    <text x="266" y="124" font-family="Consolas, SF Mono, monospace" font-size="12.5" fill="#a6a6a6" font-style="italic">// Carbon Cobalt Dark — crisp contrast &amp; cobalt accents</text>
+    <text x="266" y="146" font-family="Consolas, SF Mono, monospace" font-size="12.5">
+      <tspan fill="#c084fc">export interface</tspan><tspan fill="#ffffff"> </tspan><tspan fill="#60a5fa">ThemeSpec</tspan><tspan fill="#a1a1aa"> { </tspan><tspan fill="#fb7185">name</tspan><tspan fill="#a1a1aa">: </tspan><tspan fill="#60a5fa">string</tspan><tspan fill="#a1a1aa">; </tspan><tspan fill="#fb7185">contrast</tspan><tspan fill="#a1a1aa">: </tspan><tspan fill="#60a5fa">number</tspan><tspan fill="#a1a1aa">; }</tspan>
+    </text>
+    <text x="266" y="172" font-family="Consolas, SF Mono, monospace" font-size="12.5">
+      <tspan fill="#c084fc">export function</tspan><tspan fill="#ffffff"> </tspan><tspan fill="#2dd4bf">createTheme</tspan><tspan fill="#a1a1aa">(</tspan><tspan fill="#ffffff">mode</tspan><tspan fill="#a1a1aa">: </tspan><tspan fill="#34d399">"dark"</tspan><tspan fill="#a1a1aa"> | </tspan><tspan fill="#34d399">"light"</tspan><tspan fill="#a1a1aa">) {</tspan>
+    </text>
+    <text x="266" y="196" font-family="Consolas, SF Mono, monospace" font-size="12.5">
+      <tspan fill="#ffffff">  </tspan><tspan fill="#c084fc">const</tspan><tspan fill="#ffffff"> ratio </tspan><tspan fill="#a1a1aa">= </tspan><tspan fill="#fbbf24">21.0</tspan><tspan fill="#a1a1aa">;</tspan>
+    </text>
+    <text x="266" y="225" font-family="Consolas, SF Mono, monospace" font-size="12.5" fill="#fb414a">-   const activeTab = "#0b1835"; // tinted tab</text>
+    <text x="266" y="249" font-family="Consolas, SF Mono, monospace" font-size="12.5" fill="#34d399">+   const activeTab = mode === "dark" ? "#070707" : "#ffffff";</text>
+    <text x="266" y="274" font-family="Consolas, SF Mono, monospace" font-size="12.5">
+      <tspan fill="#ffffff">  </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#a1a1aa"> { </tspan><tspan fill="#fb7185">name</tspan><tspan fill="#a1a1aa">: </tspan><tspan fill="#34d399">"Carbon Cobalt"</tspan><tspan fill="#a1a1aa">, </tspan><tspan fill="#ffffff">activeTab</tspan><tspan fill="#a1a1aa">, </tspan><tspan fill="#ffffff">ratio</tspan><tspan fill="#a1a1aa"> }; }</tspan>
+    </text>
+
+    <!-- Bottom left card: Chat, controls & charts -->
+    <rect x="246" y="308" width="330" height="198" rx="10" fill="#070707" stroke="#121212" />
+    <text x="264" y="332" fill="#a6a6a6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">UI CONTROLS &amp; CHARTS</text>
+
+    <rect x="264" y="344" width="294" height="34" rx="7" fill="#0d0d0d" stroke="#121212" />
+    <text x="276" y="365" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5">Bundled Inter WOFF2 + Cobalt accents</text>
+
+    <rect x="264" y="390" width="96" height="30" rx="7" fill="#346bf1" />
+    <text x="284" y="409" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="500">Installed</text>
+
+    <rect x="370" y="390" width="128" height="30" rx="7" fill="#0d0d0d" stroke="#181818" />
+    <text x="384" y="409" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">validate: ok</text>
+
+    <!-- Chart bars -->
+    <rect x="264" y="438" width="50" height="52" rx="4" fill="#346bf1" />
+    <rect x="324" y="448" width="50" height="42" rx="4" fill="#2dd4bf" />
+    <rect x="384" y="458" width="50" height="32" rx="4" fill="#fbbf24" />
+    <rect x="444" y="442" width="50" height="48" rx="4" fill="#c084fc" />
+    <rect x="504" y="462" width="50" height="28" rx="4" fill="#fb7185" />
+
+    <!-- Bottom right card: Terminal -->
+    <rect x="594" y="308" width="330" height="198" rx="10" fill="#070707" stroke="#121212" />
+    <text x="612" y="332" fill="#a6a6a6" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1">TERMINAL · ANSI 16</text>
+
+    <rect x="612" y="344" width="294" height="146" rx="8" fill="#000000" stroke="#121212" />
+    <text x="626" y="368" font-family="Consolas, SF Mono, monospace" font-size="12">
+      <tspan fill="#10b981">➜</tspan><tspan fill="#ffffff"> </tspan><tspan fill="#2dd4bf">carbon-cobalt</tspan><tspan fill="#a6a6a6"> git:(main)</tspan>
+    </text>
+    <text x="626" y="390" font-family="Consolas, SF Mono, monospace" font-size="12">
+      <tspan fill="#346bf1">orca</tspan><tspan fill="#ffffff"> plugin validate . → </tspan><tspan fill="#34d399">ok</tspan>
+    </text>
+
+    <!-- ANSI Row 1 -->
+    <rect x="626" y="412" width="29" height="22" rx="4" fill="#191919" stroke="#262626" />
+    <rect x="660" y="412" width="29" height="22" rx="4" fill="#fb414a" />
+    <rect x="694" y="412" width="29" height="22" rx="4" fill="#10b981" />
+    <rect x="728" y="412" width="29" height="22" rx="4" fill="#fe9a00" />
+    <rect x="762" y="412" width="29" height="22" rx="4" fill="#346bf1" />
+    <rect x="796" y="412" width="29" height="22" rx="4" fill="#c084fc" />
+    <rect x="830" y="412" width="29" height="22" rx="4" fill="#2dd4bf" />
+    <rect x="864" y="412" width="29" height="22" rx="4" fill="#e4e4e7" />
+
+    <!-- ANSI Row 2 -->
+    <rect x="626" y="442" width="29" height="22" rx="4" fill="#a6a6a6" />
+    <rect x="660" y="442" width="29" height="22" rx="4" fill="#ff6467" />
+    <rect x="694" y="442" width="29" height="22" rx="4" fill="#34d399" />
+    <rect x="728" y="442" width="29" height="22" rx="4" fill="#fbbf24" />
+    <rect x="762" y="442" width="29" height="22" rx="4" fill="#60a5fa" />
+    <rect x="796" y="442" width="29" height="22" rx="4" fill="#d8b4fe" />
+    <rect x="830" y="442" width="29" height="22" rx="4" fill="#5eead4" />
+    <rect x="864" y="442" width="29" height="22" rx="4" fill="#ffffff" />
+  </g>
+
+  <!-- Window border -->
+  <rect x="16" y="16" width="928" height="508" rx="12" fill="none" stroke="#181818" stroke-width="1" />
+</svg>
